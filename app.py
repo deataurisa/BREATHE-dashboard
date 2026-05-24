@@ -359,7 +359,7 @@ with st.sidebar:
     col1, col2 = st.columns([1, 2])
 
     with col1:
-        st.image("logoBREATHE.svg", width=50)
+        st.image("LogoBREATHE.svg", width=50)
 
     with col2:
         st.markdown("""
